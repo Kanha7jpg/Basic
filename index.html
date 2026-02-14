@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <section class="hero">
+      <div>
+        <p class="kicker">Personal Budget</p>
+        <h1>Personal Finance Dashboard</h1>
+        <p class="subtitle">Track income, spending, and savings progress in one place.</p>
+      </div>
+      <button class="action">Export Summary</button>
+    </section>
+
+    <section class="metrics" id="metrics"></section>
+
+    <section class="panel chart-panel">
+      <div class="panel-head">
+        <h2>Income vs Spending</h2>
+        <span id="trendTag" class="tag"></span>
+      </div>
+      <div class="chart-wrap" id="cashflowChart" aria-label="Income and spending chart"></div>
+      <div class="legend">
+        <span><i class="dot income"></i>Income</span>
+        <span><i class="dot expense"></i>Spending</span>
+      </div>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="panel-head">
+        <h2>Recent Transactions</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Description</th>
+              <th>Category</th>
+              <th class="right">Amount</th>
+            </tr>
+          </thead>
+          <tbody id="transactionsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
